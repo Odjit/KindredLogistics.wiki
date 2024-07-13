@@ -8,10 +8,6 @@ Designed to automate the transfer of items between different chests and refining
 
 The Conveyor System enables players to link multiple inventories together, allowing materials to flow automatically from one station to another. By setting up conveyor links, players can create a seamless production line for refining items, reducing the need to manually move resources between different stations. Once set up, conveyor systems will maintain 2 recipe ingredients at a time in the refining station. This gives a buffer to the amount of times the mod checks all territories for when to update the amounts. If crafting speed is set to really fast on a server, refining stations may not be as 'continual' or smooth merely because they are processing the ingredients faster than the checks come by.  
 
-### Permissions
-
-The conveyor system will only work on a territory if the actual owner of that territory has them enabled personally. If you are merely a clan member, your personal setting will not effect their castle. Clan ownership is not enough, it is only personal ownership. You can check the actual owner of a territory by looking at the world map and hovering over the territory in which you are attempting to use the conveyors.
-
 ### Setting Up Conveyors
 While you can name your chests or station something else, you must add on the conveyor names. 
 To utilize the Conveyor System, players must adhere to a specific naming convention for their stations: (Sender/Receiver)Group#
@@ -29,6 +25,9 @@ You can name a particular chest/station with both s# and r# to have it receive i
 - A papermill that processes the sawdust into paper could be named `Paper r0`.
 
 ## How to Use the Conveyor System
+### Permissions
+
+The conveyor system will only work on a territory if the actual owner of that territory has them enabled personally. If you are merely a clan member, your personal setting will not effect their castle. Clan ownership is not enough, it is only personal ownership. You can check the actual owner of a territory by looking at the world map and hovering over the territory in which you are attempting to use the conveyors.
 
 ### Step-by-Step Instructions
 
