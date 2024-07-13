@@ -29,7 +29,8 @@ You can name a particular chest/station with both s# and r# to have it receive i
 
 The conveyor system will only work on a territory if the actual owner of that territory has them enabled personally. If you are merely a clan member, your personal setting will not effect their castle. Clan ownership is not enough, it is only personal ownership. You can check the actual owner of a territory by looking at the world map and hovering over the territory in which you are attempting to use the conveyors.
 
-### Enabling and Disabling the Conveyor System for a territory by the owner
+### Enable/Disable
+Use the following command to enable/disable the Conveyor System for a territory by the owner.
 **Command**
 
 ```
