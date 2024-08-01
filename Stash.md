@@ -1,6 +1,6 @@
 ## Overview
 
-The **`.stash`** and **sortstash** options are integral features of the **KindredLogistics** mod for **V Rising**, designed to streamline inventory management by allowing players to quickly send items from their inventory to chests located within their territory. This functionality helps players maintain organization and ensures that resources are efficiently managed. 
+The **`.stash`** and **sortstash** options are designed to streamline inventory management by allowing players to quickly send items from their inventory to chests with matching items located within their territory. This functionality helps players maintain organization.
 
 **`.stash`** is always enabled. **sortstash** is disabled by default, and must be enabled for use.
 
@@ -8,7 +8,7 @@ The **`.stash`** and **sortstash** options are integral features of the **Kindre
 
 ### What It Does
 
-The **`.stash`** command sends all items from a player’s inventory, excluding those in the hotbar, to chests that contain matches to the item type within the player’s territory. This is particularly useful for players looking to declutter their inventory without manually transferring each item. It will only stash to the territory the player is currently standing in, *if* that territory is their own or an allied (clan) territory. It is not dictated by distance, so neighboring allied territories will not accidently stash into one another.
+The **`.stash`** command sends all items from a player’s inventory, *excluding those in the hotbar*, to chests that contain matches to the item type within the player’s territory. This is particularly useful for players looking to declutter their inventory without manually transferring each item. It will only stash to the territory the player is currently standing in, *if* that territory is their own or an allied (clan) territory. It is not dictated by distance, so neighboring allied territories will not accidently stash into one another.
 
 ### How to Use .stash
 
