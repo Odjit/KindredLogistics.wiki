@@ -1,8 +1,4 @@
-## Overview
-
-The **`.stash`** and **sortstash** options are designed to streamline inventory management by allowing players to quickly send items from their inventory to chests with matching items located within their territory. This functionality helps players maintain organization.
-
-**`.stash`** is always enabled. **sortstash** is disabled by default, and must be enabled for use.
+_**Note:**_ **`.stash`** is always enabled. **sortstash** is disabled by default, and must be enabled for use.
 
 # The `.stash` Command
 
