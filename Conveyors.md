@@ -1,7 +1,3 @@
-## Overview
-
-Designed to automate the transfer of items between different chests and refining stations. This system allows players to set up complex production chains, making resource management more efficient and reducing the manual labor involved in refining materials.
-
 ## What the Conveyor System Does
 
 ### Functionality
