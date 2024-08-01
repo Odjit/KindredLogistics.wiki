@@ -1,5 +1,3 @@
-# Commands Overview
-
 Using the global settings enable/disable flags will turn on or off the features server-wide. Players will be unable to enable the systems that are globally disabled.
 
 ## Admin Commands
