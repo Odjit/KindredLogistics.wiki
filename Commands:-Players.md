@@ -1,5 +1,3 @@
-# Commands Overview
-
 ## Player Settings Commands
 
 | Command                          | Description                                                                                   | Shortcut     |
