@@ -17,5 +17,5 @@
 |----------------------------------|-----------------------------------------------------------------------------------------------|------------------------|
 | .stash                           | Sends all items besides the hotbar in your inventory to chests in your territory.           |                        |
 | .pull (item) (quantity)         | Takes specified items out of your chests to your inventory.                                  | .pull plank 50         |
-| .finditem (item)                | Searches for an item and returns the names of the chests that contain it.                   | .fi "Blood Essence"            |
+| .finditem (item)                | Searches for an item and returns the names of the chests that contain it.                   | .fi "Blood Essence" |
 
