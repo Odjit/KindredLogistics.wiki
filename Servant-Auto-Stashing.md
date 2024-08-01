@@ -15,7 +15,7 @@ To enable or disable the Auto Stashing feature, use the following command:
 - **Command**: `.logistics autostashmissions`
 - **Shortcut**: `.l asm`
 
-Remember that just like conveyors, the owner of the territory is the one who's settings will be used to decide if servants will auto-stash. Being in a clan does not qualify. The plot owner must have it enabled in their personal settings.
+Remember that just like conveyors, **the owner of the territory is the one who's settings will be used** to decide if servants will auto-stash. Being in a clan does not qualify. The plot owner must have it enabled in their personal settings.
 
 ## How to Use the Auto Stashing Feature
 
