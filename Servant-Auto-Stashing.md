@@ -1,7 +1,3 @@
-## Overview
-
-This functionality allows servants to automatically deposit their gathered items into designated chests or "Mission overflow chests," ensuring players can maintain a tidy inventory without manual intervention.
-
 ## What Auto Stashing Does
 
 ### Functionality
