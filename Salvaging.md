@@ -1,7 +1,7 @@
 ## Auto-Salvage
 
 ### Functionality
-The auto-salvage feature enables players to send salvageable items to devourers from a larger chest inventory. By labelling a chest `salvage`, that chest will feed any devourers on the territory, allowing players to get through massive amounts of items much faster. Once done breaking down the items, the devourers will attempt to stash the results to any matching chest using the same stash feature players use.
+The auto-salvage feature enables players to send salvageable items to devourers from a larger chest inventory. By labelling a chest `salvage`, that chest will feed any devourers on the territory, allowing players to get through massive amounts of items much faster. Once done breaking down the items, the devourers will attempt to stash the results to any matching chest using the same stash feature players use. You can have several chests labelled `salvage` if you wish, they will all feed into devourers.
 
 ### Command Activation
 to use the salvage feature, the player must ensure the command is enabled:
