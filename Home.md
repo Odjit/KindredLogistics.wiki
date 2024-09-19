@@ -14,7 +14,7 @@
   - Players can setup groups of refining stations that work in tandem to avoid excessive manual relocation of materials from station to station. Refining stations named 's0' will send required ingredients for recipes to other refining stations named 'r0', and multiple groups can be defined by using other numbers. For example, a sawmill and furnace both named 's0' will supply another sawmill named 'r0' with the ingredients needed for reinforced planks as the ingredients are produced. This can be used to create complex production chains to automate the refining of various materials and further controlled by toggling recipes on and off in the station menus.
   - Conveyor stations can be named S0R0 to both send and receive items. So for example you can have a chest with ore be "IronOreS1" sending out ore to a furnace named "IronFurnace R1S1". The Iron furnace will receive from the chest, and send out bars to the next station (in this case, a sawmill labelled "ReinforcedPlanksR1", or a chest labelled "IronIngotsR1" that has at least 1 ingot in it to store the output.
 
-## ** Salvaging**
+## **Salvaging**
   - Players can set a chest to send salvageable items to a devourer automatically. Label a chest "salvage" and it will auto-feed into any devourers on the territory. Once complete, those devourers will attempt to stash the results.
 
  ## **Reminder**
