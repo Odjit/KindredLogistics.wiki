@@ -19,7 +19,7 @@ To use the Find Item feature, players need to enter the command in the chat:
 
 2. **Open the Chat**: Access the chat input where commands can be entered.
 
-3. **Type the Command**: Enter the command using the appropriate syntax. For example:
+3. **Type the Command**: Enter the command using the appropriate syntax. Use quotes for exact matching or names that have spaces. For example:
 
    ```
    .finditem "Blood Essence"
