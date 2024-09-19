@@ -14,7 +14,7 @@ The basic syntax is:
 
 This command will pull the item specified from the chests where they are stored, placing them directly into your inventory.
 
-**Note**: If the item name contains spaces, it must be enclosed in quotes. For example:
+**Note**: If the item name contains spaces or you seek an exact match, it must be enclosed in quotes. For example:
 
 ```
 .pull "Blood Essence" 10
