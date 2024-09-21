@@ -7,6 +7,7 @@
 | .logistics dontpulllast          | Turns on or off your personal ability to not pull the last item from a container.              | .l dpl       |
 | .logistics autostashmissions     | Turns on or off your servants from autostashing into chests/Mission overflow chests.         | .l asm       |
 | .logistics conveyor               | Turns on or off your personal ability to set up linked inventories for crafting materials.    | .l co        |
+| .logistics salvage                | Turns on or off your personal ability to set up auto salvage connections.                     | .l sal       |
 | .logistics silentstash            | Turns on or off the ability to have stash not report where you stash items.                   | .l ssh       |
 | .logistics silentpull             | Turns on or off the ability to have pull not report where you pull items from.                | .l sp        |
 | .logistics settings               | Shows the enabled/disabled status of the above systems.                                       | .l s         |
