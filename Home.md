@@ -17,6 +17,12 @@
 ## **Salvaging**
   - Players can set a chest to send salvageable items to a devourer automatically. Label a chest "salvage" and it will auto-feed into any devourers on the territory. Once complete, those devourers will attempt to stash the results.
 
+## **Unit Spawners**
+  - Players can set a chest to send resources to the three unit spawners: tombs, vermin nests and stygian circles. Label a chest "spawner" and it will auto-feed into any of those three spawners on the territory. Remember to turn off any units you do not wish to spawn at the station.
+
+## ** Braziers **
+  - Players can set a chest to send resources to their braziers automatically. Label a chest "brazier" and it will auto-feed bones into any braziers on the territory.
+
  ## **Reminder**
   - If you have dontPullLast enabled, nothing, including crafting, will take the only version of an item from a chest. This is useful for keeping a chest with a single item in it for stashing purposes, but if you're crafting and you have exact mats stored you might want to toggle it off.
   - Find item beams will only be present for one beam per chest. So if two players are searching planks on the same plot, only one will keep the beam.
