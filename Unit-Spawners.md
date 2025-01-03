@@ -1,7 +1,3 @@
-## **Unit Spawners**
-  - Players can set a chest to send resources to the three unit spawners: tombs, vermin nests and stygian circles. Label a chest "spawner" and it will auto-feed into any of those three spawners on the territory. Remember to turn off any units you do not wish to spawn at the station.
-
-
 ## Unit Spawners
 
 ### Functionality
