@@ -4,7 +4,7 @@
 The unit spawner feature enables players to send recipe items to spawners from a larger chest inventory. By labelling a chest `spawner`, that chest will feed any spawners on the territory, allowing players to get through massive amounts of items much faster. You can have several chests labelled `spawner` if you wish, they will all feed into any spawner that has a recipe activated for the mats contained.
 
 ### Command Activation
-to use the salvage feature, the player must ensure the command is enabled:
+to use the spawner feature, the player must ensure the command is enabled:
 - **Command**: `.logistics unitspawner`
 - **Shortcut**: `.l us`
 
