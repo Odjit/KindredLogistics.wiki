@@ -22,11 +22,12 @@
 
 ## **Braziers**
   - Players can set a chest to send resources to their braziers automatically. Label a chest "brazier" and it will auto-feed bones into any braziers on the territory. 
-  - **Solar and Proximity Control**: Name a brazier "solar" and it will automatically turn on and off with the day. Name a brazier "prox" and it will turn on when any allied played approaches during the day.
+  - **Solar and Proximity Control**: Similar to QuickBrazier by Harminded and others in concept, but differently and individually handled! Name a brazier "solar" and it will automatically turn on and off with the day. Name a brazier "prox" and it will turn on when any allied played approaches during the day.
 
  ## **Reminder**
   - If you have dontPullLast enabled, nothing, including crafting, will take the only version of an item from a chest. This is useful for keeping a chest with a single item in it for stashing purposes, but if you're crafting and you have exact mats stored you might want to toggle it off.
   - Find item beams will only be present for one beam per chest. So if two players are searching planks on the same plot, only one will keep the beam.
   - Check what you have enabled with `.l s` if you feel a system isn't working.
   - Stash will only send out items that exactly match that which you have stored. If it doesn't stash, you don't have a chest with that item in it, or the chest is full.
+  - Proximity braziers will only update with territory checks, or about every 5 seconds. They're made speedier and detect you from farther than they reach to make up for delay!
     
