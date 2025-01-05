@@ -1,7 +1,7 @@
 ## Mist Braziers
 
 ### Functionality
-The braziers feature enables players to send recipe items to spawners from a larger chest inventory. By labelling a chest `brazier`, that chest will feed any mist braziers on the territory, allowing players to keep their braziers stocked appropriately from one location. You can have several chests labelled `brazier` if you wish, they will all feed into any mist braziers on the territory. Further more, naming a brazier `solar` will make it so those braziers automatically turn off and on with the day/night schedule. If you really crave efficiency, they you can name a brazier `prox` and it will only turn on during the day when it detects an allied player nearby. The mod checks a territory about every 5 seconds, so expect that delay.
+The braziers feature enables players to send recipe items to spawners from a larger chest inventory. By labelling a chest `brazier`, that chest will feed any mist braziers on the territory, allowing players to keep their braziers stocked appropriately from one location. You can have several chests labelled `brazier` if you wish, they will all feed into any mist braziers on the territory. Further more, naming a brazier `solar` will make it so those braziers automatically turn off and on with the day/night schedule. If you really crave efficiency, they you can name a brazier `prox` and it will only turn on during the day when it detects an allied player nearby. The mod checks a territory about every 5 seconds, so expect that delay. For proximity braziers, the growth speed of the mist is 30x faster than normal (.5 sec instead of 15 seconds).
 
 ### Command Activation
 To use the mist brazier feature, the player must ensure the command is enabled:
