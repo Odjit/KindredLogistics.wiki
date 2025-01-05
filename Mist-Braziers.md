@@ -31,4 +31,6 @@ To use the Solar/Prox features, the global command must be enabled (player contr
 - **Territory Ownership**: As with most of the features, the actual owner of the territory's settings will determine whether brazier feeding is possible. Clan mate association is not enough.
 - **Inventory Management**: 
   - Make sure that your labelled chests have inventory within them.
+- **Solar Braziers**:
+  - They will always turn off and on during night/day, no matter if there are online players. This is intentional, to allow for community gardens to be useable by non-allied players while still allowing some efficiency. 
 - **Proximity Range/Timing**: The territory will check for updates about every 5 seconds or so, so that is the reaction time. The distance it looks for on braziers is 20 coordinate points, or about 4 foundation tiles worth of distance. It will only activate for those within the same clan or the owner.
