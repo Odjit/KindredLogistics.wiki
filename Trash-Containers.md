@@ -1,7 +1,7 @@
 ## What counts as “Trash”
 
 * Any **allied chest** in the **same territory** whose **name contains** `trash` (case-insensitive).
-  Examples: `Trash`, `trash can`, `burn-trash`, `✖ trash bin`.
+  Examples: `Trash`, `trash can`, `burn-trash`.
 
 There is no special blocklist for Trash during matching. If you put items in your Trash chest, normal player stashing can top up those same stacks. If you want Trash to stay a one-way sink, keep it empty between clears.
 
