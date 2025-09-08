@@ -11,15 +11,13 @@ Adding "trash" to any chest will just allow it to be deleted if you choose.
 
 ## How to empty Trash
 
-You have two ways to clear items from Trash chests.
-
-### 1) Double-sort (fast, per-chest)
+### 1) Double-sort
 
 * Open a chest that has `trash` in the name.
 * **Double tap the sort button in the chest's inventory** while that chest is open.
-* That chest is emptied. You will get a confirmation line in chat.
+* That chest will be emptied.
 
-### 2) Command (bulk, all trash in territory)
+### 2) Command
 
 * **Command**: `.emptytrash`
 * Empties **all** Trash chests in your current territory.
@@ -37,16 +35,12 @@ Emptying is refused if any of these are true:
 * The heart is in an **active event** (for example attacked).
 * You are **in PvP combat**.
 
-You will get a clear error message in each case.
-
 ---
 
-## Interaction with stashing and conveyors
+## Interaction with stashing
 
 * **Player stashing**: Trash is **not excluded** from the “match existing stacks” scan. If a Trash chest already contains an item, stashing may add more of that item. Solution: keep Trash chests empty or avoid seeding them with items you care about.
-* **Overflow**: unrelated. Overflow is a fallback target and source for stashing and conveyors. Trash is not used as a fallback.
-* **Salvage**: unrelated. Use `salvage` chests to feed a Devourer via Auto Salvage. They are excluded from player stashing; Trash is not.
-* **Conveyors**: Trash is **ignored** by conveyors. It is not a sender or a receiver by design.
+* Trash is not part of the overflow or conveyor system, unless it is also paired with those tokens. For example: `trash overflow` `trash r6`
 
 ---
 
