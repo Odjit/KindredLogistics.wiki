@@ -2,7 +2,7 @@
 
 ### Functionality
 
-The Conveyor System enables players to link multiple inventories together, allowing materials to flow automatically from one station to another. By setting up conveyor links, players can create a seamless production line for refining items, reducing the need to manually move resources between different stations. Once set up, conveyor systems will maintain 2 recipe ingredients at a time in the refining station. This gives a buffer to the amount of times the mod checks all territories for when to update the amounts. If crafting speed is set to really fast on a server, refining stations may not be as 'continual' or smooth merely because they are processing the ingredients faster than the checks come by.  
+The Conveyor System enables players to link multiple inventories together, allowing materials to flow automatically from one station to another. By setting up conveyor links, players can create a seamless production line for refining items, reducing the need to manually move resources between different stations. Once set up, the system maintains a buffer per recipe input in the receiving station: it targets 5× the per-craft requirement for each input item in the station’s input inventory. This gives a buffer to the amount of times the mod checks all territories for when to update the amounts. 
 
 ### Command Activation
 
@@ -17,7 +17,7 @@ To utilize the Conveyor System, players must adhere to a specific naming convent
 
 - **Sending Inventory**: Name these stations/chests using an "s" prefix (e.g., `s0`, `s1`).
 - **Receiving Inventory**: Name these stations/chests using an "r" prefix (e.g., `r0`, `r1`).
-- **Groups**: After the "s" or "r" you specify a number to choose a conveyor group. This establishes different lines of conveyors.
+- **Groups**: After the "s" or "r" you specify a number to choose a conveyor group. This establishes different lines of conveyors. Senders feed receivers with the same group number.
 
 You can name a particular chest/station with both s# and r# to have it receive items, process them, and then send them off to another chest/station within the group.
 
@@ -42,10 +42,12 @@ The conveyor system will only work on a territory if the actual owner of that te
    - For input stations: Use `r` (e.g., `r0`).
 
 3. **Set Up Connections**: 
-   - A station named `s0` will send materials to the next station named `r0`.
+   - A station named `s0` will send materials to stations named `r0`.
    - You can create multiple groups by using different numbers (e.g., `s1`, `r1`).
+   - Order of operations during each tick: the system first drains Overflow to receivers, then feeds receivers from station senders in the same group, then from chest senders in the same group.
+   - Chest senders only feed stations. They do not feed receiver chests directly.
 
-4. **Check Recipe Requirements**: Ensure that the necessary recipes are checked in the receiving stations, so they can process the materials as they arrive.
+4. **Check Recipe Requirements**: Ensure that the necessary recipes are unlocked _and_ enabled (checked) in the receiving stations, so they can process the materials as they arrive. Disable (uncheck) to filter out unwanted recipes.
 
 5. **Monitor Production**: As materials flow through the conveyor system, monitor the output of each station to ensure everything is functioning as expected.
 
@@ -57,3 +59,26 @@ The conveyor system will only work on a territory if the actual owner of that te
 - **Inventory Management**: Monitor the inventory levels of each chest to prevent halts in production.
 
 - **Recipes**: Ensure that all stations have the correct recipes selected to process incoming materials effectively.
+- **Overflow Behavior**: Overflow chests are group-agnostic and are consumed first to satisfy receiver needs. Leftovers from station senders go to Overflow.
+
+
+---
+
+# Tech Details
+
+These details summarize the exact rules used by the system.
+
+* **Tokens**: Names are parsed with `r(\d+)` and `s(\d+)`. Tokens can be anywhere in the name and can be combined (for example `r3s3`).
+* **Receiver Station demand**:
+
+  * For each **unlocked** and **not disabled** recipe, for each input item, target **5×** the per-craft requirement in the **input** inventory.
+  * If the station has a **matching floor**, reduce the target to **75%** of the above.
+* **Receiver chests**: Any chest with `r#` “wants” any item types already present. Seed with a single item to attract that type. There is no fixed cap beyond inventory limits.
+* **Order of operations per tick**:
+
+  1. **Overflow to receivers**: Pulls from all Overflow chests across the territory into any receiver that wants the item. **Groups are ignored** at this step.
+  2. **Station senders to receivers**: For each `s#` station output, feed `r#` receivers in the **same group**. If supply exceeds demand, the **leftover goes to Overflow**.
+  3. **Chest senders to stations**: For each `s#` chest, feed **stations only** in the same group, keeping **1** of each item in the sender chest.
+* **Distribution when supply is short**: Items are split **proportionally** among receivers that still need them. If supply is enough, receivers are filled, and any **station** leftovers are dumped into Overflow.
+* **Overflow definition**: Any allied chest in the territory whose name contains `overflow`. Overflow acts as both a **source** (drained first) and a **sink** (leftovers from station senders).
+* **Scope**: Same-territory only. Allied inventories only. Cross-territory links are not considered.
