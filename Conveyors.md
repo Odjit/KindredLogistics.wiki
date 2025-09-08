@@ -66,8 +66,6 @@ The conveyor system will only work on a territory if the actual owner of that te
 
 # Tech Details
 
-These details summarize the exact rules used by the system.
-
 * **Tokens**: Names are parsed with `r(\d+)` and `s(\d+)`. Tokens can be anywhere in the name and can be combined (for example `r3s3`).
 * **Receiver Station demand**:
 
