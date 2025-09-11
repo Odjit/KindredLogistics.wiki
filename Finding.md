@@ -35,7 +35,7 @@ To use the Finding feature, players need to enter the command in the chat:
    ```
    .finditem plank
    ```
-Hit enter.
+   Hit enter.
 
 4. **Follow the Beam**: After executing the command, a beam will appear, guiding you to the chests containing the requested item. Follow the beam to retrieve your item.
 
