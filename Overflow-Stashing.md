@@ -7,7 +7,7 @@ Overflow is a safety net. If an item cannot be placed into a matching stash, it 
 * Any **allied** chest inside the **same territory** whose **name contains** `overflow` (case-insensitive) is treated as an Overflow stash.
   Examples: `Overflow`, `Ore Overflow`, `overflow bin`, `backup-overflow`.
 * Overflow stashes act only as a fallback for items that have no where to stash to. They are not considered when looking for matching homes for items.
-* Overflow chests cannot be ignored with the `''` ignoring suffix. If you want them to be ignored, remove the overflow name first.
+* Overflow chests can be ignored by Logistics with the `''` ignoring suffix.
 
 ## The stash order of operations
 
@@ -32,6 +32,7 @@ When you stash from a player inventory or a station output, in order:
 These chest names are skipped during the “match existing stacks” pass so they do not compete with your organized storage (unless also marked as a receiver so that the conveyor system will interact.):
 
 * Chests whose name contains **`salvage`**. These are reserved for Auto Salvage to feed a Devourer.
+* Chests whose name contains **`spoils`**. These are reserved for the remainders from servant missions only.
 * Chests whose name contains **`overflow`**. These are reserved as Overflow only.
 * Any chest whose name **ends with** `''` (two single quotes). This is an opt out from logistics scans (unless also an overflow).
 
