@@ -20,6 +20,15 @@ The **`.stash`** command sends all items from a player’s inventory, *excluding
 
 Players can prevent specific chests from receiving items by naming them with two single apostrophes at the end. For example, a chest named `IronOre''` will not receive any iron ore from the stash command.
 
+### What chests are deliberately ignored during player stashing
+
+These chest names are skipped during the “match existing stacks” pass so they do not compete with your organized storage (unless also marked as a receiver so that the conveyor system will interact.):
+
+* Chests whose name contains **`salvage`**. These are reserved for Auto Salvage to feed a Devourer.
+* Chests whose name contains **`spoils`**. These are reserved for the remainders from servant missions only.
+* Chests whose name contains **`overflow`**. These are reserved as Overflow only.
+* Any chest whose name **ends with** `''` (two single quotes). This is an opt out from logistics scans (unless also an overflow).
+
 # The Sortstash Setting
 
 ### What It Does
