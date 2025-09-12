@@ -10,3 +10,5 @@ Using the global settings enable/disable flags will turn on or off the features 
 | .logisticsglobal conveyor         | Turns on or off the ability for players to set up linked inventories for crafting materials. | .lg co       |
 | .logisticsglobal salvage          | Turns on or off the ability for players to set up auto salvaging systems                     | .lg sal      |
 | .logisticsglobal settings         | Shows the enabled/disabled status of the logistics systems.                                  | .lg s        |
+| .adminstash (item) (amount)       | Spawns in items to stash to the current territory                                 |       |
+| .emptytrash        | Empties all items in all of your trash containers at once.                                |        |
