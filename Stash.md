@@ -29,6 +29,16 @@ These chest names are skipped during the “match existing stacks” pass so the
 * Chests whose name contains **`overflow`**. These are reserved as Overflow only.
 * Any chest whose name **ends with** `''` (two single quotes). This is an opt out from logistics scans (unless also an overflow).
 
+## Safety gates (when stashing is blocked)
+
+Emptying is refused if any of these are true:
+
+* You are **outside a territory**.
+* You are **dead** or **downed**.
+* The castle heart for that territory is **not allied** with you.
+* The heart is in an **active event** (for example attacked).
+* You are **in PvP combat**.
+
 # The Sortstash Setting
 
 ### What It Does
